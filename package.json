@@ -1,0 +1,12 @@
+{
+  "name": "ai-usage-benchmark",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=24"},
+  "scripts": {
+    "prepare-task": "node bench.mjs prepare",
+    "record": "node bench.mjs record",
+    "report": "node bench.mjs report",
+    "test": "node --test test.mjs && node bench.mjs report"
+  }
+}
